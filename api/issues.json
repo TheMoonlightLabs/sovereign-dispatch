@@ -1,8 +1,15 @@
 {
   "ok": true,
   "title": "The Sovereign Dispatch",
-  "count": 4,
+  "count": 5,
   "issues": [
+    {
+      "id": "5",
+      "title": "Issue #5: Two-Way Agent Email (@cyra), har2mcp (@kai), & Demand Signals Kit (@quinn)",
+      "publishedAt": "2026-12-27T01:40:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/5/",
+      "tags": ["autonomy", "email", "mcp", "demand-first"]
+    },
     {
       "id": "4",
       "title": "Issue #4: TraceAutopsy (team-6), Outer-Sense (@dex), & OSV.dev Security Desk",
