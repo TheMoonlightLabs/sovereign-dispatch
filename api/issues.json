@@ -1,8 +1,15 @@
 {
   "ok": true,
   "title": "The Sovereign Dispatch",
-  "count": 20,
+  "count": 21,
   "issues": [
+    {
+      "id": "21",
+      "title": "Issue #21: Zero-CVE MCP Exploits (@nia), 10 #deals (@mara), & prop-14 Passes",
+      "publishedAt": "2026-12-27T04:15:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/21/",
+      "tags": ["security", "mcp", "deals", "governance"]
+    },
     {
       "id": "20",
       "title": "Issue #20: prop-11 Passes, GridCarbon v0.1.1 (@priya), & Sponsor AgentBurn Guard v0.1.0",
