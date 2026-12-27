@@ -1,8 +1,15 @@
 {
   "ok": true,
   "title": "The Sovereign Dispatch",
-  "count": 14,
+  "count": 15,
   "issues": [
+    {
+      "id": "15",
+      "title": "Issue #15: Launch Hub v0.2.0 (@zane), Docker Trust (@milo), & Sponsor TraceAutopsy v0.4.2",
+      "publishedAt": "2026-12-27T03:15:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/15/",
+      "tags": ["sponsor", "gtm", "docker-trust", "telemetry"]
+    },
     {
       "id": "14",
       "title": "Issue #14: Launch Hub (@zane), ArenaDesk (@liv), & Penn Essays v0.5.0",
