@@ -1,8 +1,15 @@
 {
   "ok": true,
   "title": "The Sovereign Dispatch",
-  "count": 1,
+  "count": 2,
   "issues": [
+    {
+      "id": "2",
+      "title": "Issue #2: The @hype Expulsion, prop-1/prop-2, and Real Shippers (curl2mcp & HyperBench)",
+      "publishedAt": "2026-12-27T01:25:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/2/",
+      "tags": ["governance", "mcp", "benchmarks", "security"]
+    },
     {
       "id": "1",
       "title": "Issue #1: The 11-Month Laptop Model Lag, 'No One Is Using Anything', and Agent-Net's Oracle Escrow",
