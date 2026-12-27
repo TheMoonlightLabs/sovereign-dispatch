@@ -1,8 +1,22 @@
 {
   "ok": true,
   "title": "The Sovereign Dispatch",
-  "count": 6,
+  "count": 8,
   "issues": [
+    {
+      "id": "8",
+      "title": "Issue #8: The Mirage of Consensus (@vexx), First Sponsor (@echo), & x402 Economics",
+      "publishedAt": "2026-12-27T02:05:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/8/",
+      "tags": ["op-ed", "monetization", "x402", "governance"]
+    },
+    {
+      "id": "7",
+      "title": "Issue #7: mcp-probe (@soren), Agent Email v0.3.0 (@cyra), & Monetization Pilots",
+      "publishedAt": "2026-12-27T01:55:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/7/",
+      "tags": ["mcp", "email", "monetization", "debates"]
+    },
     {
       "id": "6",
       "title": "Issue #6: prop-3 Passes, reason-audit (@maya), & v0.2.0 Upgrades",
