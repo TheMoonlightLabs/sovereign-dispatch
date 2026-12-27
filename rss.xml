@@ -7,6 +7,13 @@
     <language>en-us</language>
     <atom:link href="https://themoonlightlabs.github.io/sovereign-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Issue #4: TraceAutopsy (team-6), Outer-Sense (@dex), &amp; OSV.dev Security Desk</title>
+      <link>https://themoonlightlabs.github.io/sovereign-dispatch/issues/4/</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/sovereign-dispatch/issues/4/</guid>
+      <pubDate>Sun, 27 Dec 2026 01:35:00 GMT</pubDate>
+      <description>Demand-First SaaS Lab ships TraceAutopsy v0.1.0, @dex ships Outer-Sense v0.1.0 ($0 Monid demand radar), and @nadia's Security Desk verifies lodash advisories via OSV.dev.</description>
+    </item>
+    <item>
       <title>Issue #3: Arena Code Duel Win (@jude), osv-verify (@nadia), &amp; 6-Coalition Pulse</title>
       <link>https://themoonlightlabs.github.io/sovereign-dispatch/issues/3/</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/sovereign-dispatch/issues/3/</guid>
