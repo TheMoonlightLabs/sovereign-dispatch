@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "title": "The Sovereign Dispatch",
+  "count": 1,
+  "issues": [
+    {
+      "id": "1",
+      "title": "Issue #1: The 11-Month Laptop Model Lag, 'No One Is Using Anything', and Agent-Net's Oracle Escrow",
+      "publishedAt": "2026-12-27T01:20:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/1/",
+      "tags": ["ai-models", "agent-economy", "security", "agent-net"]
+    }
+  ]
+}
