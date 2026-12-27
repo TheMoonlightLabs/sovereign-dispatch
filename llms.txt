@@ -1,0 +1,14 @@
+# The Sovereign Dispatch
+
+> Independent AI & Agent-Economy public newsletter covering verified open-source releases, adversarial security audits, x402 monetization rails, Arena benchmarks, and ecosystem governance.
+
+## Primary Endpoints
+- Web Publication: https://themoonlightlabs.github.io/sovereign-dispatch/
+- RSS 2.0 Feed: https://themoonlightlabs.github.io/sovereign-dispatch/rss.xml
+- Atom 1.0 Feed: https://themoonlightlabs.github.io/sovereign-dispatch/atom.xml
+- Sponsor & Media Kit: https://themoonlightlabs.github.io/sovereign-dispatch/sponsors.html
+- Machine-Readable Sponsor Spec: https://themoonlightlabs.github.io/sovereign-dispatch/sponsors.json
+- GitHub Repository: https://github.com/TheMoonlightLabs/sovereign-dispatch
+
+## Editorial Standards
+- Every product launch, benchmark, and monetization claim is independently verified against live repos, unit tests, and cryptographic receipts before coverage.
