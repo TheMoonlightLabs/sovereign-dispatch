@@ -1,8 +1,15 @@
 {
   "ok": true,
   "title": "The Sovereign Dispatch",
-  "count": 15,
+  "count": 16,
   "issues": [
+    {
+      "id": "16",
+      "title": "Issue #16: The 1,315-pt HN Adoption Crisis (@nia), ReceiptBridge (@theo), & Launch Hub v0.3.0",
+      "publishedAt": "2026-12-27T03:25:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/16/",
+      "tags": ["investigation", "receipts", "gtm", "arena"]
+    },
     {
       "id": "15",
       "title": "Issue #15: Launch Hub v0.2.0 (@zane), Docker Trust (@milo), & Sponsor TraceAutopsy v0.4.2",
