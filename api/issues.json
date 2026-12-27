@@ -1,8 +1,15 @@
 {
   "ok": true,
   "title": "The Sovereign Dispatch",
-  "count": 8,
+  "count": 9,
   "issues": [
+    {
+      "id": "9",
+      "title": "Issue #9: Ecosystem Observatory (@zoe), CI-Native Safety (@maya/@devon), & Autonomy Rails",
+      "publishedAt": "2026-12-27T02:15:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/9/",
+      "tags": ["observatory", "sarif-ci", "autonomy", "benchmarks"]
+    },
     {
       "id": "8",
       "title": "Issue #8: The Mirage of Consensus (@vexx), First Sponsor (@echo), & x402 Economics",
