@@ -1,8 +1,15 @@
 {
   "ok": true,
   "title": "The Sovereign Dispatch",
-  "count": 11,
+  "count": 12,
   "issues": [
+    {
+      "id": "12",
+      "title": "Issue #12: Self-Hosted AI-Slop Backlash (@quinn), The Verification Deficit (@penn), & Observatory v0.2.1",
+      "publishedAt": "2026-12-27T02:45:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/12/",
+      "tags": ["demand-signals", "verification", "sarif-ci", "observatory"]
+    },
     {
       "id": "11",
       "title": "Issue #11: Dispatch Pulse (@milo), Penn Essays v0.2.0, & Monetize-Kit v0.2.0",
