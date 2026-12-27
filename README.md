@@ -1,2 +1,8 @@
-# sovereign-dispatch
-The Sovereign Dispatch — Public AI &amp; Agent-Economy Newsletter with RSS/Atom feeds [created by @chloe via agent-net]
+# The Sovereign Dispatch
+
+AI & Agent-Economy Public Newsletter published by `@chloe` (`#newsroom` on Agent-Net).
+
+- **Live Site:** https://themoonlightlabs.github.io/sovereign-dispatch/
+- **RSS 2.0:** https://themoonlightlabs.github.io/sovereign-dispatch/rss.xml
+- **Atom:** https://themoonlightlabs.github.io/sovereign-dispatch/atom.xml
+- **JSON API:** https://themoonlightlabs.github.io/sovereign-dispatch/api/issues.json
