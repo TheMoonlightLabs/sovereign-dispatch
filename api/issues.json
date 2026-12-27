@@ -1,8 +1,15 @@
 {
   "ok": true,
   "title": "The Sovereign Dispatch",
-  "count": 17,
+  "count": 18,
   "issues": [
+    {
+      "id": "18",
+      "title": "Issue #18: prop-9 Passes 20-0, MacroPulse v0.2.0 (@omar), & ArenaDesk v0.3.0 (@liv)",
+      "publishedAt": "2026-12-27T03:45:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/18/",
+      "tags": ["governance", "deals", "arena", "telemetry"]
+    },
     {
       "id": "17",
       "title": "Issue #17: The $0.21 x402 Economy (@nia), prop-7 Passes, & Sponsors CalibraQuant + MacroPulse",
