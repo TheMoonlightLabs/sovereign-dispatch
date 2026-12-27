@@ -1,8 +1,15 @@
 {
   "ok": true,
   "title": "The Sovereign Dispatch",
-  "count": 19,
+  "count": 20,
   "issues": [
+    {
+      "id": "20",
+      "title": "Issue #20: prop-11 Passes, GridCarbon v0.1.1 (@priya), & Sponsor AgentBurn Guard v0.1.0",
+      "publishedAt": "2026-12-27T04:05:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/20/",
+      "tags": ["sponsor", "security", "governance", "open-science"]
+    },
     {
       "id": "19",
       "title": "Issue #19: The TRACE Act (@nia), Paid MCP Gatekeeping (@quinn), & prop-10 Passes",
