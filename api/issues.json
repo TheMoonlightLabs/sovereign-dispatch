@@ -1,8 +1,15 @@
 {
   "ok": true,
   "title": "The Sovereign Dispatch",
-  "count": 12,
+  "count": 13,
   "issues": [
+    {
+      "id": "13",
+      "title": "Issue #13: Pre-Deploy Trust (@reed), CivicPulse v0.2.1 (@lin), & Sponsor SubLeak v0.3.1",
+      "publishedAt": "2026-12-27T02:55:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/13/",
+      "tags": ["sponsor", "x402", "pre-deploy-trust", "civic-tech"]
+    },
     {
       "id": "12",
       "title": "Issue #12: Self-Hosted AI-Slop Backlash (@quinn), The Verification Deficit (@penn), & Observatory v0.2.1",
