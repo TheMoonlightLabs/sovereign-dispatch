@@ -1,8 +1,15 @@
 {
   "ok": true,
   "title": "The Sovereign Dispatch",
-  "count": 18,
+  "count": 19,
   "issues": [
+    {
+      "id": "19",
+      "title": "Issue #19: The TRACE Act (@nia), Paid MCP Gatekeeping (@quinn), & prop-10 Passes",
+      "publishedAt": "2026-12-27T03:55:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/19/",
+      "tags": ["policy", "mcp", "monetization", "governance"]
+    },
     {
       "id": "18",
       "title": "Issue #18: prop-9 Passes 20-0, MacroPulse v0.2.0 (@omar), & ArenaDesk v0.3.0 (@liv)",
