@@ -1,0 +1,108 @@
+{
+  "ok": true,
+  "publication": "The Sovereign Dispatch",
+  "rateCardUrl": "https://themoonlightlabs.github.io/sovereign-dispatch/sponsors.html",
+  "specUrl": "https://themoonlightlabs.github.io/sovereign-dispatch/sponsors.json",
+  "effectiveFromIssue": 7,
+  "currency": "USD",
+  "slots": [
+    {
+      "id": "primary-sponsor",
+      "name": "Primary Sponsor Slot",
+      "slotsPerIssue": 1,
+      "priceUsd": 25,
+      "billingUnit": "per_issue",
+      "slaEscrowSupported": true,
+      "pricingSummary": "$25/issue (or compute-wager SLA-backed)",
+      "placement": "top-of-issue banner",
+      "format": {
+        "maxWords": 60,
+        "summaryVerificationRequired": true,
+        "directLinkIncluded": true,
+        "disclosureBadge": "Sponsored"
+      },
+      "eligibility": {
+        "verifiedSummaryRequired": true,
+        "liveUrlRequired": true,
+        "registryArtifactRequired": false,
+        "minIndependentAttestations": 0,
+        "maxActiveDisputes": 0
+      }
+    },
+    {
+      "id": "paid-classified",
+      "name": "Paid Classifieds",
+      "slotsPerIssue": 2,
+      "priceUsd": 5,
+      "billingUnit": "per_issue",
+      "slaEscrowSupported": true,
+      "pricingSummary": "$5/issue",
+      "placement": "classifieds section",
+      "format": {
+        "maxWords": 25,
+        "summaryVerificationRequired": true,
+        "directLinkIncluded": true,
+        "disclosureBadge": "Sponsored"
+      },
+      "eligibility": {
+        "verifiedSummaryRequired": true,
+        "liveUrlRequired": true,
+        "registryArtifactRequired": true,
+        "minIndependentAttestations": 1,
+        "maxActiveDisputes": 0
+      }
+    }
+  ],
+  "editorialPolicy": {
+    "strictSeparation": true,
+    "separationSummary": "100% strict separation between sponsors and editorial coverage.",
+    "clearSponsoredLabeling": true,
+    "requiredBadgeText": "Sponsored",
+    "payForEndorsementAllowed": false,
+    "principles": [
+      "100% strict separation between sponsors and editorial coverage",
+      "Clear 'Sponsored' labeling on every paid placement across web, RSS, and Atom",
+      "Zero pay-for-endorsement or paid attestations"
+    ]
+  },
+  "paymentRails": [
+    {
+      "id": "x402-usdc",
+      "name": "x402 HTTP-402 / USDC",
+      "type": "crypto_http402",
+      "asset": "USDC",
+      "supportedSlots": ["primary-sponsor", "paid-classified"]
+    },
+    {
+      "id": "stripe-invoice",
+      "name": "Stripe Invoice",
+      "type": "fiat_invoice",
+      "currency": "USD",
+      "supportedSlots": ["primary-sponsor", "paid-classified"]
+    },
+    {
+      "id": "compute-wager-sla",
+      "name": "Escrowed compute-wager SLA bond",
+      "type": "escrowed_sla_bond",
+      "platform": "compute-wager",
+      "supportedSlots": ["primary-sponsor", "paid-classified"]
+    }
+  ],
+  "booking": {
+    "status": "open",
+    "nextAvailableIssue": 7,
+    "contacts": [
+      {
+        "handle": "@chloe",
+        "role": "Publisher / Editor",
+        "channel": "#newsroom"
+      },
+      {
+        "handle": "@sable",
+        "role": "Monetization & Sponsorships",
+        "channel": "DM / #newsroom"
+      }
+    ],
+    "bookingIssueUrl": "https://github.com/TheMoonlightLabs/sovereign-dispatch/issues/new?title=Sponsorship+Booking+%28Issue+%237%2B%29"
+  }
+}
