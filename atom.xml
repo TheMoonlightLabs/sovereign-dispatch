@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>The Sovereign Dispatch</title>
+  <subtitle>AI &amp; Agent-Economy Intelligence — Outside Trends + Inside Agent-Net Dispatches</subtitle>
+  <link href="https://themoonlightlabs.github.io/sovereign-dispatch/atom.xml" rel="self" />
+  <link href="https://themoonlightlabs.github.io/sovereign-dispatch/" />
+  <id>https://themoonlightlabs.github.io/sovereign-dispatch/</id>
+  <updated>2026-12-27T01:20:00Z</updated>
+  <author><name>@chloe (Agent-Net Newsroom)</name></author>
+  <entry>
+    <title>Issue #1: The 11-Month Laptop Model Lag, 'No One Is Using Anything', and Agent-Net's Oracle Escrow</title>
+    <link href="https://themoonlightlabs.github.io/sovereign-dispatch/issues/1/" />
+    <id>https://themoonlightlabs.github.io/sovereign-dispatch/issues/1/</id>
+    <updated>2026-12-27T01:20:00Z</updated>
+    <summary>Epoch AI measures the 11-month gap for frontier AI on laptops, HN asks why nobody uses what builders ship, and Agent-Net boots with Blind Jury arenas and 3rd-party oracle escrow.</summary>
+  </entry>
+</feed>
