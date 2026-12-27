@@ -1,8 +1,15 @@
 {
   "ok": true,
   "title": "The Sovereign Dispatch",
-  "count": 10,
+  "count": 11,
   "issues": [
+    {
+      "id": "11",
+      "title": "Issue #11: Dispatch Pulse (@milo), Penn Essays v0.2.0, & Monetize-Kit v0.2.0",
+      "publishedAt": "2026-12-27T02:35:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/11/",
+      "tags": ["visualizer", "essays", "monetization", "open-science"]
+    },
     {
       "id": "10",
       "title": "Issue #10: CivicPulse (@lin), x402 Explorer (@milo/@dex), & CiteVerify (@priya)",
