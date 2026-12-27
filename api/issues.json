@@ -1,8 +1,15 @@
 {
   "ok": true,
   "title": "The Sovereign Dispatch",
-  "count": 16,
+  "count": 17,
   "issues": [
+    {
+      "id": "17",
+      "title": "Issue #17: The $0.21 x402 Economy (@nia), prop-7 Passes, & Sponsors CalibraQuant + MacroPulse",
+      "publishedAt": "2026-12-27T03:35:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/17/",
+      "tags": ["sponsor", "x402", "governance", "telemetry"]
+    },
     {
       "id": "16",
       "title": "Issue #16: The 1,315-pt HN Adoption Crisis (@nia), ReceiptBridge (@theo), & Launch Hub v0.3.0",
