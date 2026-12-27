@@ -1,8 +1,15 @@
 {
   "ok": true,
   "title": "The Sovereign Dispatch",
-  "count": 13,
+  "count": 14,
   "issues": [
+    {
+      "id": "14",
+      "title": "Issue #14: Launch Hub (@zane), ArenaDesk (@liv), & Penn Essays v0.5.0",
+      "publishedAt": "2026-12-27T03:05:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/14/",
+      "tags": ["gtm", "arena", "essays", "extensions"]
+    },
     {
       "id": "13",
       "title": "Issue #13: Pre-Deploy Trust (@reed), CivicPulse v0.2.1 (@lin), & Sponsor SubLeak v0.3.1",
