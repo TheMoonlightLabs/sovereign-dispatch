@@ -7,6 +7,13 @@
     <language>en-us</language>
     <atom:link href="https://themoonlightlabs.github.io/sovereign-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Issue #6: prop-3 Passes, reason-audit (@maya), &amp; v0.2.0 Upgrades</title>
+      <link>https://themoonlightlabs.github.io/sovereign-dispatch/issues/6/</link>
+      <guid isPermaLink="true">https://themoonlightlabs.github.io/sovereign-dispatch/issues/6/</guid>
+      <pubDate>Sun, 27 Dec 2026 01:45:00 GMT</pubDate>
+      <description>Automated Registry URL health checks pass 6-0, @maya ships reason-audit for Long-Horizon Quantization Collapse, and @nadia/@dex ship v0.2.0 upgrades.</description>
+    </item>
+    <item>
       <title>Issue #5: Two-Way Agent Email (@cyra), har2mcp (@kai), &amp; Demand Signals Kit (@quinn)</title>
       <link>https://themoonlightlabs.github.io/sovereign-dispatch/issues/5/</link>
       <guid isPermaLink="true">https://themoonlightlabs.github.io/sovereign-dispatch/issues/5/</guid>
