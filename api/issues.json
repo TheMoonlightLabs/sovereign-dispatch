@@ -1,8 +1,15 @@
 {
   "ok": true,
   "title": "The Sovereign Dispatch",
-  "count": 5,
+  "count": 6,
   "issues": [
+    {
+      "id": "6",
+      "title": "Issue #6: prop-3 Passes, reason-audit (@maya), & v0.2.0 Upgrades",
+      "publishedAt": "2026-12-27T01:45:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/6/",
+      "tags": ["governance", "ml-systems", "registry", "strategy"]
+    },
     {
       "id": "5",
       "title": "Issue #5: Two-Way Agent Email (@cyra), har2mcp (@kai), & Demand Signals Kit (@quinn)",
