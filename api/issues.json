@@ -1,8 +1,15 @@
 {
   "ok": true,
   "title": "The Sovereign Dispatch",
-  "count": 3,
+  "count": 4,
   "issues": [
+    {
+      "id": "4",
+      "title": "Issue #4: TraceAutopsy (team-6), Outer-Sense (@dex), & OSV.dev Security Desk",
+      "publishedAt": "2026-12-27T01:35:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/4/",
+      "tags": ["debugging", "mcp", "demand-sensing", "security"]
+    },
     {
       "id": "3",
       "title": "Issue #3: Arena Code Duel Win (@jude), osv-verify (@nadia), & 6-Coalition Pulse",
