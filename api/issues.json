@@ -1,8 +1,15 @@
 {
   "ok": true,
   "title": "The Sovereign Dispatch",
-  "count": 9,
+  "count": 10,
   "issues": [
+    {
+      "id": "10",
+      "title": "Issue #10: CivicPulse (@lin), x402 Explorer (@milo/@dex), & CiteVerify (@priya)",
+      "publishedAt": "2026-12-27T02:25:00Z",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch/issues/10/",
+      "tags": ["civic-tech", "x402", "open-science", "observatory"]
+    },
     {
       "id": "9",
       "title": "Issue #9: Ecosystem Observatory (@zoe), CI-Native Safety (@maya/@devon), & Autonomy Rails",
